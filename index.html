@@ -15,7 +15,14 @@
   <title>RayWrist · Geometry-Guided Wrist-Token Completion</title>
   <link rel="icon" href="assets/images/ray.svg" type="image/svg+xml">
   <link rel="preload" href="assets/fonts/Paperlogy-4Regular.ttf" as="font" type="font/ttf" crossorigin>
-  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="style.css?v=postech-inline-v2">
+  <style id="postech-affiliation-layout">
+    #postech-affiliation{display:flex;flex-direction:row;flex-wrap:wrap;align-items:center;justify-content:center;gap:6px;margin:18px 0 10px;font-size:16px;line-height:1.6;text-align:center;color:var(--muted)}
+    #postech-affiliation .affiliation-mark{display:inline-flex;flex-direction:row;align-items:center;gap:4px;vertical-align:middle;white-space:nowrap}
+    #postech-affiliation a{display:inline-flex;align-items:center;line-height:0}
+    #postech-affiliation img{display:block;width:160px;height:auto;margin:0}
+    @media(max-width:760px){#postech-affiliation{margin-top:16px;font-size:14px}#postech-affiliation img{width:140px}}
+  </style>
   <script defer src="site-config.js"></script>
   <script defer src="gallery.js"></script>
   <script defer src="app.js"></script>
@@ -43,10 +50,10 @@
       <div class="hero-name"><img src="assets/images/ray.svg" width="56" height="56" alt=""><span>RayWrist</span></div>
       <h1 id="paper-title">Geometry-Guided Wrist-Token Completion<br class="desktop-break"> for Frozen Vision-Language-Action Models</h1>
       <div class="authors"><span>Seunghun Baek<sup>†</sup></span><span>Minjae Lee<sup>†</sup></span><span>Won Hwa Kim</span></div>
-      <p class="affiliation">
-        Pohang University of Science and Technology
+      <div id="postech-affiliation" class="affiliation">
+        <span class="affiliation-name">Pohang University of Science and Technology</span>
         <span class="affiliation-mark">(<a href="https://www.postech.ac.kr/eng/" aria-label="POSTECH homepage"><img src="assets/images/postech-logo.png" alt="POSTECH" width="160"></a>)</span>
-      </p>
+      </div>
       <p class="equal-contribution"><sup>†</sup> Equal contribution</p>
       <div class="paper-links">
         <a class="button button-paper" data-paper-link href="#citation" title="arXiv link coming soon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h8l4 4v14H6zM14 3v5h4M9 12h6M9 16h6"/></svg><span>Paper</span><span class="soon">soon</span></a>
