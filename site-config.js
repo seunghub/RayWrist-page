@@ -1,5 +1,5 @@
-// Set paperUrl to the arXiv abstract page when the preprint is released.
+// Public links for RayWrist.
 window.RAYWRIST_SITE = {
   codeUrl: "https://github.com/seunghub/RayWrist",
-  paperUrl: ""
+  paperUrl: "https://arxiv.org/abs/2612.14342"
 };
